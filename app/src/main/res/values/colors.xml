@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tui_green">#00FF41</color>
+    <color name="tui_black">#0D0208</color>
+    <color name="tui_dark_green">#003B00</color>
+    <color name="tui_gray">#151515</color>
+</resources>
